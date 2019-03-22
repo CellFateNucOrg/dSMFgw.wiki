@@ -1,4 +1,4 @@
-#Comparing QuasR and bwa-meth alignments of dSMF data
+# Comparing QuasR and bwa-meth alignments of dSMF data
 
 Using QuasR to align my dSMF data I found great variability in the number of mapped reads depending on the library. In some cases up to 90% of the reads were not aligned. For example, for two genome wide dSMF libraries of wildtype *C. elegans*, the QuasR QC showing similar metrics for the two library, such as the read quality:
 
