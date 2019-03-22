@@ -1,6 +1,6 @@
 Welcome to the dSMFgw wiki!
 
-dSMF sequence reads need to be aligned with a bisulfite-conversion aware aligner. The pipeline used by Krebs **et al.** (2017, Mol Cell 67(3):411-422) uses read trimming with Trimmomatic and then QuasR for alignment and methylation calling. In my hands this pipeline has sometimes discarded up to 90% of the reads for no apparent reason. QuasR relies on Rbowtie, and as far as I can tell it is only the first version of Bowtie. This is now an old and not very good aligner. Therefore I have created a new pipeline based on bwa-meth. The pipeline contains several steps: 
+dSMF sequence reads need to be aligned with a bisulfite-conversion aware aligner. The pipeline used by Krebs *et al.* (2017, Mol Cell 67(3):411-422) uses read trimming with Trimmomatic and then QuasR for alignment and methylation calling. In my hands this pipeline has sometimes discarded up to 90% of the reads for no apparent reason. QuasR relies on Rbowtie, and as far as I can tell it is only the first version of Bowtie. This is now an old and not very good aligner. Therefore I have created a new pipeline based on bwa-meth. The pipeline contains several steps: 
 
 1. Trimming fastq reads with Cutadapt then Trimmomatic
 
@@ -14,6 +14,6 @@ dSMF sequence reads need to be aligned with a bisulfite-conversion aware aligner
 
 6. Cipping overlapping reads with Bamutil clipOverlap to avoid double counting of Cs in insert size is less than 2xread length - this produced soft clipped reads in the bam file.
 
-These final bam files with the extension **.noOL.bam** are indexed and imported into QuasR for calling of C methylation, creating single molecule matrices and producing various plots. 
+These final bam files with the extension *.noOL.bam* are indexed and imported into QuasR for calling of C methylation, creating single molecule matrices and producing various plots. 
 
 The pipeline includes QC plots of fastq files by fastq
